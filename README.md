@@ -177,8 +177,7 @@ project/
 │   ├── memory/                 # Session memory management
 │   ├── api/                    # API routes and schemas
 │   └── db/                     # Database models
-├── frontend/                   # Next.js frontend
-└── IMPLEMENTATION_GUIDE.md     # Detailed implementation guide
+└── frontend/                   # Next.js frontend
 ```
 
 ## Development
