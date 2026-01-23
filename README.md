@@ -64,7 +64,6 @@ OPENAI_MODEL=gpt-4o-mini
 EMBEDDING_MODEL=text-embedding-3-small
 DATABASE_URL=sqlite:///./sessions.db
 CHROMA_PERSIST_DIR=./chroma_db
-USE_REAL_STOCK_API=false
 ```
 
 5. Initialize database:
