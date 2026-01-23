@@ -180,10 +180,6 @@ project/
 └── frontend/                   # Next.js frontend
 ```
 
-## Development
-
-See `IMPLEMENTATION_GUIDE.md` for detailed phase-by-phase implementation instructions.
-
 ## License
 
 MIT
